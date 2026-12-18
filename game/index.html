@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Duel — a card duel against the Keeper</title>
+<link rel="stylesheet" href="css/table.css">
+</head>
+<body>
+<main id="table">
+  <header id="top-row">
+    <div id="keeper-hud" class="hud"></div>
+    <div id="keeper-hand" class="hand hand-keeper" aria-label="Keeper hand"></div>
+    <div id="round-box">
+      <div id="round-label">Round 1</div>
+      <div id="legend"></div>
+    </div>
+  </header>
+
+  <section id="arena" aria-label="Duel arena"></section>
+  <p id="mood-label"></p>
+  <div id="history"></div>
+
+  <footer id="bottom-row">
+    <div id="player-hud" class="hud"></div>
+    <div id="player-hand" class="hand hand-player" aria-label="Your hand"></div>
+    <div id="how-to">
+      <b>How to duel</b>
+      <span>Pick 1 of 3 cards. Winning suit doubles its value.
+      The difference burns the loser's life. First ember out loses.</span>
+      <span class="how-keys">Click a card, or press 1 · 2 · 3</span>
+    </div>
+  </footer>
+
+  <section id="title-screen" class="screen">
+    <div class="screen-inner">
+      <h1 class="game-title">EMBER<br>DUEL</h1>
+      <div id="hero-card"></div>
+      <p class="title-sub">Out-burn the Keeper. Fire › Leaf › Stone › Water › Fire —<br>
+      winning suit doubles your card. Save your Wild Ember for the kill.</p>
+      <button id="play-button" class="big-button">▶ PLAY</button>
+    </div>
+  </section>
+
+  <section id="end-screen" class="screen hidden">
+    <div class="screen-inner">
+      <div class="end-flourish" aria-hidden="true">
+        <span class="fly-card fly-a"></span><span class="fly-card fly-b"></span>
+        <span class="fly-card fly-c"></span><span class="fly-card fly-d"></span>
+        <span class="fly-card fly-e"></span>
+      </div>
+      <h1 id="end-word" class="end-word won">VICTORY</h1>
+      <p id="end-detail"></p>
+      <button id="again-button" class="big-button">↻ DUEL AGAIN</button>
+    </div>
+  </section>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
